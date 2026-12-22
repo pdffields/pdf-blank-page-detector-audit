@@ -1,0 +1,13 @@
+{
+  "name": "pdf-blank-page-detector-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to detect structurally blank or near-empty PDF pages locally (missing /Contents streams, tiny content operators, page count audit).",
+  "type": "module",
+  "bin": { "pdf-blank-page-detector-audit": "./cli.mjs" },
+  "scripts": { "test": "node cli.test.mjs" },
+  "keywords": ["remove-blank-pages-from-pdf", "pdf-blank-pages", "pdf-audit", "duplex-scan", "cli", "zero-dependency"],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/remove-blank-pages-from-pdf",
+  "repository": { "type": "git", "url": "https://github.com/pdffields/pdf-blank-page-detector-audit.git" }
+}
